@@ -1,0 +1,66 @@
+﻿Tier
+	Level target
+	Combat requirements
+	Dungeon requirements
+	Materials
+	Buffs
+	A1
+	Reach level 2,500
+	Kill 125 NPCs; kill 10 bosses; deal 10M damage
+	—
+	—
+	+10% Money, +10% Gems, +2% CDR, +5% Luck
+	A2
+	Reach level 5,000
+	Kill 400 NPCs; kill 25 bosses; deal 50M damage; use abilities 150 times
+	—
+	5 Void Fragment; 2 Limitless Ring
+	+10% Money, +10% Gems, +2% CDR, +5% Luck
+	A3
+	Reach level 6,000
+	Kill 500 NPCs; kill 50 bosses; use abilities 500 times; deal 250M damage
+	Clear Shadow Dungeon (Easy) 10 times
+	7 Dismantle Fang; 5 Dark Ring
+	+10% Money, +10% Gems, +2% CDR, +5% Luck
+	A4
+	Reach level 7,000
+	Kill 625 NPCs; kill 50 bosses; use abilities 500 times; deal 1B damage
+	Clear Shadow Dungeon (Medium) 10 times
+	4 Reiatsu Core; 1 Blood Ring
+	+10% Money, +10% Gems, +2% CDR, +5% Luck
+	A5
+	Reach level 8,000
+	Kill 750 NPCs; kill 150 bosses; use abilities 750 times; deal 5B damage
+	Clear Shadow Dungeon (Hard) 10 times
+	2 Hog Fragment; 2 Atomic Core
+	+10% Money, +10% Gems, +2% CDR, +5% Luck
+	A6
+	Reach level 8,500
+	Kill 850 NPCs; kill 250 bosses; deal 20B damage; use abilities 850 times
+	Clear Rune Dungeons (Medium) 10 times; clear Shadow Dungeons (Medium) 5 times
+	3 Blood Ring; 3 Soul Flame
+	+10% Money, +10% Gems, +5% Luck
+	A7
+	Reach level 9,000
+	Kill 1,000 NPCs; kill 350 bosses; deal 75B damage; use abilities 1,000 times
+	Clear Rune Dungeons (Hard) 10 times; clear Shadow Dungeons (Hard) 10 times
+	2 Cursed Flesh; 2 Infinity Essence
+	+10% Money, +10% Gems, +5% Luck
+	A8
+	Reach level 10,000
+	Kill 1,250 NPCs; kill 500 bosses; deal 350B damage; use abilities 1,200 times
+	Clear Rune Dungeons (Hard) 10 times; clear Shadow Dungeons (Hard) 10 times
+	2 Phantasm Core; 3 Slime Core
+	+10% Money, +10% Gems, +5% Luck
+	A9
+	Reach level 11,500
+	Kill 1,500 NPCs; kill 700 bosses; deal 1000B damage; use abilities 1,500 times
+	Clear Rune Dungeons (Hard) 10 times; clear Shadow Dungeons (Hard) 10 times; clear 15 Medium+ Boss Rushes
+	2 Azure Heart; 2 Evolution Fragment
+	+10% Money, +10% Gems, +5% Luck
+	A10
+	Reach level 13,000
+	Kill 2,000 NPCs; kill 1,000 bosses; deal 7500B damage; use abilities 2,000 times
+	Clear Rune Dungeons (Hard) 10 times; clear Shadow Dungeons (Hard) 10 times; reach Floor 75+ twice in Infinite Tower
+	2 Path Fragment; 3 Corrupt Crown
+	+10% Money, +10% Gems, +2% CDR, +5% Luck

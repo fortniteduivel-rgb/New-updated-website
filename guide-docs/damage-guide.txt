@@ -1,0 +1,165 @@
+﻿Sailor Piece Damage Guide
+Goal: stack as much raw Damage, Crit Chance, and Crit Damage as possible while keeping your build type consistent. For most endgame damage tests, a good target is roughly 1,000% total Damage, 80–100% Crit Chance, and 240–300% Crit Damage.
+	
+
+1. Core damage priorities
+The cleanest way to scale damage is to build in layers. Start with permanent progression first, then optimize your build-specific systems.
+·           Max your level and put stat points into the stats that match your build.
+·           Use a strong title from boss drops for extra damage once you unlock one.
+·           Pick a top spec for your weapon type and use the F move when the spec gains bonus damage from it.
+·           Upgrade Blessings, Enchantments, Haki, Runes, and the Skill Tree before chasing tiny stat gains.
+·           Only min-max passives, powers, and artifacts after your foundation is already strong.
+
+
+2. Best specs by build
+Build type
+	Best options
+	Notes
+	Melee
+	Moon Slayer / Strongest Shinobi
+	Use the F move for the extra 30% damage when applicable.
+	Sword
+	Ice Queen / Atomic / True Manipulator
+	Use the F move for the extra 30% damage when applicable.
+	General rule
+	Stay on one damage route
+	Do not mix sword-focused and melee-focused boosts unless your build really benefits from both.
+	 
+3. Blessings, enchantments, and NPC upgrades
+·           Blessings: go to Shibuya Station and use the Blessing NPC to upgrade your spec. B10 is the highest rank and gives the strongest damage gain.
+·           Enchantments: also at Shibuya Station, use the Enchantment NPC to upgrade boss-drop armor. This helps with Damage, Damage Reduction, and Defense. E10 is the highest rank.
+·           Stat NPC: on Sailor Island, the Stat NPC can improve Damage, Crit Chance, and Crit Damage. SSS is strong, but Z is the best if you can afford it.
+
+
+
+
+
+
+4. Haki progression
+Haki is one of the most important permanent systems because it adds large damage boosts and unlocks more progression.
+Haki
+	Location
+	Max level
+	Why it matters
+	How to level
+	Armament
+	Snow Island (back area)
+	100
+	At max level it can add about 75.5% more damage.
+	Keep it active while killing NPCs.
+	Observation
+	Desert Island
+	50
+	Does not directly add damage, but you need level 25 for Conqueror Haki.
+	Let NPCs hit you while it is active.
+	Conqueror
+	Shibuya Station, right side behind Sukuna
+	35
+	At max level it gives about 34% more damage.
+	Activate it and kill NPCs for exp.
+	Conqueror Haki requirements: Ascension 5, Armament Haki level 45, and Observation Haki level 25.
+
+
+5. Rerolls: traits, race, and clan
+System
+	Best for melee
+	Best for sword
+	Fallback option
+	Trait
+	Emperor
+	Emperor
+	Keep rerolling until the trait fits your build.
+	Race
+	Warlord
+	Swordblessed
+	Luckborn is also usable for overall damage, but pure sword damage is stronger for sword builds.
+	Clan
+	Upper
+	Frostbane
+	Eminence works for melee if you miss Upper; Pride works for sword if you miss Frostbane.
+	
+
+6. Runes, titles, aura, and cosmetics
+·           Runes: Primordial and Radiant from Tower are the best rune options if you can get them. Havoc and Fortune from Rune Dungeon are solid replacements until then.
+·           Rune levels matter. Even a strong rune becomes much better once you level it up.
+·           Titles: boss-drop titles raise damage by different amounts. Check title pity if you want to see how far you are from unlocking one.
+·           Aura / Cosmetic: any Legendary aura and any Legendary cosmetic are the best options for pure damage.
+
+
+7. Skill Tree and token systems
+·           Skill Tree location: Slime Island.
+·           Every 250 NPC kills gives 1 point.
+·           Maxing the whole tree takes 122,500 total kills, which equals 490 points.
+·           This is a huge long-term source of Damage, Crit Chance, and Crit Damage.
+·           Tower Island and Sailor Island token shops (Tower / Boss Rush) also help because Tower Tokens and Boss Rush Tokens can be used for extra Damage, Crit Chance, and Crit Damage.
+
+
+8. Spec passives and powers
+These systems matter a lot once the rest of your build is already solid. Good rolls on the passive or power can push your damage much higher.
+System
+	Best use case
+	Best stat focus
+	Rampage passive
+	Best general damage-over-time scaling
+	Damage, Crit Chance, Crit Damage
+	Executioner passive
+	Best for bosses once they fall below 50% HP
+	Crit Chance, Crit Damage
+	Berserker passive
+	Good for damage testing and burst screenshots
+	Damage, Crit Damage
+	Cursedbrand power
+	Increases the damage enemies take after being hit by Cursedbrand
+	Damage, Crit Chance, Crit Damage
+	Colossus power
+	Strong boss damage option
+	Damage, Crit Chance, Crit Damage
+	Locations: Spec Passives on Judgement Island and Powers on Lawless Island.
+
+
+9. Artifact setup
+Legendary Abyssal artifacts as the best endgame option, farmed around Snow Island / Lawless. For damage builds, the goal is to line up strong main stats with strong offensive substats.
+Slot
+	Recommended main stat
+	Best substats to look for
+	Roll ranges  
+	Helmet
+	HP%
+	Crit Chance / Crit Damage / Damage
+	CC 6–11%, CD 11–18%, DMG 4–9%
+	Gloves
+	Damage
+	Crit Chance / Crit Damage
+	CC 6–11%, CD 11–18%
+	Chest
+	Crit Damage, Crit Chance, or Damage
+	Fill the two missing offensive substats
+	CC 6–11%, CD 11–18%, DMG 4–9%
+	Boots
+	Damage
+	Crit Chance / Crit Damage
+	CC 6–11%, CD 11–18%
+	Other passive ranges: Defense 8–15%, Flat Defense 20,000–50,000, Damage Reduction 2–4%, Lifesteal 0.5–1.5%, and HP Regen 7.5–15%. These are useful for survivability, but they are not your first priority if your goal is peak damage.
+
+
+10. Recommended order to increase damage faster
+·           1) Reach max level and allocate stat points correctly.
+·           2) Get the right spec for your build and unlock the right title when possible.
+·           3) Level Armament Haki first, then Observation, then Conqueror.
+·           4) Upgrade Blessings, Enchantments, the Stat NPC, and the Skill Tree.
+·           5) Lock in your Trait, Race, and Clan.
+·           6) Farm stronger Runes, then level them.
+·           7) Roll strong Spec Passive / Power stats.
+·           8) Finish your artifact min-maxing last.
+
+
+11. Final benchmark
+Stat
+	Good endgame target
+	Damage
+	Around 1,000%
+	Crit Chance
+	80% to 100%
+	Crit Damage
+	240% to 300%
+	Crit Damage is strong only if your Crit Chance is already high enough to make it consistent. In practice, pushing Crit Damage hard while sitting below about 80% Crit Chance is usually inefficient.

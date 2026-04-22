@@ -1,0 +1,99 @@
+﻿Runes
+
+
+Rune
+	Stat effect
+	Suppression Rune
+	10–15% damage reduction
+	Guardian Rune
+	39–59% max HP
+	Frost Rune
+	Freeze for 2–3 seconds and 30–44% damage
+	Destruction Rune
+	+25–37% damage
+	Inferno Rune
+	70–104% burn damage
+	Blood Rune
+	+65–97% damage
+	Wrath Rune
+	+40–59% damage
+	Fortune Rune
+	+10–15% luck
+	Havoc Rune
+	+55–82% damage
+	Primordial Rune
+	+84–120% damage
+	Radiant Rune
+	+16–25% luck
+	 
+
+
+Tier
+	Items
+	S+
+	Primordial Rune, Radiant Rune
+	S
+	Havoc Rune, Wrath Rune, Fortune Rune
+	A
+	Destruction Rune
+	B
+	Inferno Rune, Blood Rune
+	C
+	Frost Rune, Guardian Rune, Suppression Rune
+	
+
+Accessories
+
+
+Accessory
+	How to get
+	Santa Hat
+	Santa quest reward
+	Valentine Heart
+	Cupid trial quest
+	Heart Wings
+	Trade with Valentine Merchant
+	Limitless Sorcerer (Gojo) Blindfold
+	Drop from Limitless Sorcerer (Gojo) boss
+	Knight (Saber) Armor
+	Drop from Knight boss
+	Cursed Vessel (Yuji) Hair
+	Drop from Cursed Vessel boss
+	Cursed King (Sukuna) Collar
+	Drop from Cursed King boss
+	Solo Hunter Cape
+	Drop from Solo Hunter boss
+	Dragon Slayer Sigil
+	Drop from Dragon Slayer boss
+	Qin Shi Blindfold
+	Drop from Qin Shi boss
+	Manipulator Haori
+	Drop from Manipulator boss
+	Shadow Cloak
+	Drop from Shadow boss
+	Vampire Coat
+	Drop from Vampire King boss
+	Divine Wheel
+	Drop from Strongest in History boss
+	Limitless Sorcerer Haori
+	Drop from Strongest of Today boss
+	Hollow Mask
+	Drop from Soul Reaper boss
+	Slime Wings
+	Drop from Slime boss
+	Ultimate Wings
+	Drop from Madoka boss
+	King of Heroes Armor
+	Drop from King of Heroes boss
+	Demon King Outfit
+	Drop from Demon King boss
+	Monarch Armor
+	Drop from Shadow Monarch boss
+	Atomic Outfit
+	Drop from Atomic boss
+	Abyssal Outfit
+	Buy from the Tower Shop for 900 Tower Tokens
+	Moon Outfit
+	Drop from Moon Slayer
+	Ice Outfit
+	Drop from Ice Queen

@@ -1,0 +1,88 @@
+﻿Weapon
+	Rarity
+	Location
+	How to get
+	Wooden Sword
+	Common
+	Starter Island
+	Default starter weapon.
+	Katana
+	Common
+	Starter Island
+	Buy from the Katana Seller for 2,500 money.
+	Dark Blade
+	Epic
+	Snow Island
+	Buy from the Dark Blade Seller for 250,000 money and 150 gems.
+	Gryphon
+	Legendary
+	Shibuya Station
+	Buy from the Gryphon Seller NPC for 650,000 money and 650 gems.
+	Excalibur Sword
+	Legendary
+	Boss Island
+	Dropped by Knight (Saber) at a low chance, or exchange 65 Boss Tickets.
+	Solo Hunter
+	Mythical
+	Sailor Island
+	Finish Solo Hunter (Jinwoo) trainer quests and buy it for 2.5M money.
+	Slime
+	Mythical
+	Slime Island
+	Buy from the Slime (Rimuru) trainer with Demon Lord title, 30M money, 20,000 gems, 9 Sage Pulse, 6 Tempest Seal, 3 Slime Remnant, and 1 Slime Core.
+	Manipulator Sword
+	Mythical
+	Hollow Island
+	Complete Manipulator (Aizen) quests, then pay 6M money, 10,000 gems, 10 Mirage Pendants, 6 Illusion Prisms, 3 Reiatsu Cores, and 1 Hogyoku Fragment.
+	True Manipulator
+	Mythical
+	Soul Dominion
+	Requires Transcendent Being title and Aizen Sword, plus 1 Evolution Fragment, 3 Transcendent Core, 8 Divinity Essence, 15 Fusion Ring, 75 Chrysalis Sigil, and 35,000 gems.
+	Yamato
+	Mythical
+	Judgement Island
+	Requires Blade Sovereign title and Soul Bless race, plus 1 Azure Heart, 3 Silent Storm, 7 Yamato Essence, 14 Frozen Will, and 30,000 gems.
+	Escanor
+	Mythical
+	Sailor Island
+	Low-chance Boss Rush drop from Escanor.
+	Dragon Slayer Sword
+	Mythical
+	Snow Island
+	Buy from Dragon Slayer (Ragna) with 1M money, 4,500 gems, 7 Wyrm Brand, 3 Black Frost, and 1 Silver Requiem.
+	Soul Reaper Sword
+	Mythical
+	Hollow Island
+	Buy from Soul Reaper (Ichigo) with 5M money, 8,500 gems, 2 Soul Flame, 4 Spiritual Core, and 8 Soul Fragment.
+	Shadow Sword
+	Mythical
+	Dungeon Island
+	Buy from Shadow NPC with 10M money, 15,000 gems, 1 Atomic Core, 4 Shadow Essence, 8 Void Seed, and 20 Umbral Capsule.
+	Shadow Monarch
+	Mythical
+	Dungeon Island
+	Requires King of Shadows title and Solo Hunter sword, plus 10 Monarch Core, 5 Monarch Essence, 2 Kamish Dagger, and 1 Shadow Crystal.
+	Atomic Sword
+	Mythical
+	Lawless Island
+	Requires Eminence Incarnate title and Shadow Sword, plus 45,000 gems, 1 Atomic Omen, 3 Eminence Essence, 9 Shadow Remnant, 16 Magic Shard, and 80 Abyss Sigil.
+	Abyssal Empress Sword
+	Mythical
+	Tower Island
+	Buy from the Tower Shop for 4,000 Tower Tokens.
+	Ice Queen
+	Mythical
+	Boss Island
+	Requires Frost Empress title, plus 1 Ice Core, 4 Frozen Brand, 9 Glacier Remnant, 17 Battle Shard, 25 Frost Relic, and 40,000 gems.
+	Tier
+	Items
+	S+
+	Ice Queen, Atomic, Shadow Monarch
+	S
+	Abyssal Empress, True Aizen, Yamato, Escanor, Rimuru, Shadow
+	A
+	Ichigo, Aizen, Ragna
+	B
+	Jinwoo, Saber
+	C
+	Gryphoon, Dark Blade, Katana

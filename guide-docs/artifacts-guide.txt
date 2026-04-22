@@ -1,0 +1,116 @@
+﻿Sailor Piece Artifacts Guide
+Passive stat ranges, best sets to use, and quick build recommendations
+Quick picks
+·           Best max-DPS set: Abyssal Crown
+·           Best early / easier transition set: Void Reaver
+·           Best crit-focused alternative: Black Horizon
+	Fast stat priority
+·           DPS: Crit Chance, Crit Damage, Damage
+ 
+	1) How artifacts work
+Artifacts are armor-set pieces that improve your build through main stats, sub-stats, and set effects. Each piece rolls its own stats, and equipping multiple pieces from the same set unlocks stronger set bonuses, with the full bonus at four matching pieces.
+Main stat slots
+Slot
+	Best main stats
+	Helmet
+	HP% or Flat HP
+	Body
+	Crit chance or Crit damage
+	Gloves
+	Damage
+	Boots
+	Damage
+	Passive / sub-stat ranges
+Sub-stat
+	Minimum
+	Maximum
+	Best use
+	Crit Chance
+	6%
+	10.5%
+	Top DPS stat
+	Crit Damage
+	11%
+	18%
+	Top DPS stat
+	Damage
+	4%
+	9%
+	Top DPS stat
+	Defense
+	8%
+	15%
+	Tank / balanced
+	Flat Defense
+	20,000
+	50,000
+	Tank / balanced
+	Damage Reduction
+	2%
+	4%
+	Very strong for survival
+	Lifesteal
+	0.5%
+	1.5%
+	Best sustain stat
+	HP Regen
+	7.5%
+	15%
+	Comfort / sustain
+	
+
+2) Best artifact sets to use
+The best set depends on whether you want raw damage, a balanced endgame setup, or a smoother progression path. The recommendations below combine the Beebom artifact guide with current build and tier-list summaries.
+Set
+	Best for
+	Why it stands out
+	Where to farm
+	Use priority
+	Abyssal Crown
+	Max DPS / endgame burst
+	Beebom’s current max-damage build recommends this as the best artifact set. Aim for CD or DMG main stats and CC/CD/DMG sub-stats.
+	Ninja Island and Lawless Island mobs
+	S-tier
+	Celestial Rupture
+	Best endgame all-round
+	Widely recommended as a top endgame set thanks to strong DPS and lifesteal. Great if you want both damage and sustain.
+	Shinjuku, Slime, Soul Dominion, Academy, and Judgement Island mobs / mini bosses
+	A-tier
+	Void Reaver
+	Strong early-to-mid upgrade
+	A very solid progression set before your final endgame rolls. Good stepping stone while farming bosses.
+	Shibuya, Hollow Island bosses, and Yamato on Judgement Island
+	A-tier
+	Black Horizon
+	Crit-focused alternative
+	Good if you want to lean harder into crit damage scaling. Nice secondary option when your sub-stat rolls are strong.
+	Shibuya Station and Hollow Island mobs / mini bosses
+	A-tier
+	3) Practical build templates
+Build
+	Main-stat focus
+	Sub-stat priority
+	Recommended set
+	Damage / bossing
+	Body: Crit Damage or Crit chance | Gloves: Damage | Boots: Damage
+	Crit Chance → Crit Damage → Damage
+	Abyssal Crown
+	Safer farming
+	Helmet / Boots: Defense or Flat Defense
+	Damage Reduction → Lifesteal → HP Regen
+	Void Reaver or Celestial Rupture
+	4) Full artifact set list and farm locations
+Artifact set
+	Location / source
+	Ashen Chronicles Set
+	Jungle Island and Starter Island – mobs and mini bosses
+	Void Reaver Set
+	Shibuya Station bosses, Hollow Island Manipulator, and Yamato on Judgement Island
+	Crownless Regalia Set
+	Desert Island and Snow Island – mobs and mini bosses
+	Black Horizon Set
+	Shibuya Station and Hollow Island – mobs and mini bosses
+	Celestial Rupture Set
+	Shinjuku Island, Slime Island, Soul Dominion, Academy Island, and Judgement Island – mobs and mini bosses
+	Abyssal Crown Set
+	Ninja Island and Lawless Island – mobs

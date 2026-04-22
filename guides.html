@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curse Community | Guides</title>
+    <meta name="description" content="Curse Community guide library for Sailor Piece builds, loot, weapons, forms, ascension, and progression help.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="topbar" aria-label="Site header">
+            <div class="brand">
+                <a class="brand-mark" href="index.html" aria-label="Go to home page">
+                    <img src="curse-community-avatar.jpeg" alt="Curse Community profile picture">
+                </a>
+                <div class="brand-copy">
+                    <strong>Curse Community</strong>
+                    <span>Sailor Piece community hub</span>
+                </div>
+            </div>
+
+            <nav class="topnav" aria-label="Site navigation">
+                <a href="index.html">Home</a>
+                <a href="live-values.html">Live Values</a>
+                <a class="is-current" href="guides.html">Guides</a>
+                <a href="documents.html">Documents</a>
+            </nav>
+        </header>
+
+        <section class="page-columns" aria-label="Guide page intro">
+            <article class="page-intro-card">
+                <p class="eyebrow">Guide Library</p>
+                <h1>Automated Sailor Piece Guides</h1>
+                <div class="hero-copy-stack">
+                    <p>This page now keeps the Sailor Piece guide library updated automatically, so new mechanics, relics, keys, progression routes, and Sea 2 systems can show up here without the whole page needing to be rebuilt by hand.</p>
+                    <p>Instead of manually rewriting every guide tab, Curse Community now uses a live article feed that filters to Sailor Piece content only, removes doubles, and keeps the newest matching version when a guide title appears more than once.</p>
+                    <p>That gives members one place to search for walkthroughs, tier lists, materials, progression help, and fresh release coverage without waiting for the site to be hand-updated after each patch.</p>
+                </div>
+            </article>
+
+            <aside class="page-side-card">
+                <div class="stat-card">
+                    <span>Library</span>
+                    <strong id="guide-stat-total">Loading guides...</strong>
+                    <p>Live Sailor Piece guides kept together in one searchable library.</p>
+                </div>
+                <div class="stat-card">
+                    <span>Auto Sync</span>
+                    <strong id="guide-stat-updated">Checking source...</strong>
+                    <p>The guides tab refreshes from the source so new article releases can appear automatically.</p>
+                </div>
+                <div class="stat-card">
+                    <span>Filter</span>
+                    <strong>Only Sailor Piece articles</strong>
+                    <p>Duplicate article titles are collapsed and the newest matching version is kept.</p>
+                </div>
+            </aside>
+        </section>
+
+        <section id="guides" class="guides-layout" aria-label="Curse Community guides">
+            <aside class="guide-dock">
+                <h2>Community Guides</h2>
+                <p>Auto-synced Sailor Piece articles for builds, items, progression, updates, and new release coverage.</p>
+
+                <div class="guide-search">
+                    <label for="guide-search-input">Find a guide</label>
+                    <input id="guide-search-input" type="search" placeholder="Search tier list, relics, progression, map pieces..." autocomplete="off">
+                    <span id="guide-count" class="guide-count">Showing all guides</span>
+                </div>
+
+                <div id="guide-list" class="guide-list" role="tablist" aria-label="Guide list"></div>
+
+                <div id="empty-state" class="empty-state" hidden>
+                    No guide matches that search.
+                </div>
+            </aside>
+
+            <section id="guide-panel" class="guide-panel" aria-label="Active guide" role="tabpanel" tabindex="0">
+                <div class="guide-head">
+                    <div class="guide-head-main">
+                        <p id="guide-kicker" class="guide-kicker">Guide</p>
+                        <h2 id="guide-title">Guide title</h2>
+                        <p id="guide-description" class="guide-description">Guide description.</p>
+                    </div>
+                </div>
+
+                <div id="guide-highlights" class="guide-highlights" aria-label="Guide highlights"></div>
+                <div id="guide-sections" class="guide-sections" aria-label="Guide content"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="site.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>

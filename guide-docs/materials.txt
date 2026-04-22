@@ -1,0 +1,339 @@
+﻿Materials
+
+
+This section is grouped alphabetically so it is easier to search when you are crafting or checking boss drops.
+Materials A–H
+
+
+Item
+	Rarity
+	How to obtain
+	Abyss Edge
+	Epic
+	17.5% drop from Solo Hunter
+	Adamantite
+	Mythical
+	Under 1% drop from Snow Island, Shibuya Station, and Hollow Island enemies
+	Ancient Shard
+	Legendary
+	4.5–6.5% drop from King of Heroes
+	Atomic Core
+	Mythical
+	0.75–3% drop from Shadow
+	Aura Crate
+	Secret
+	Boss drops
+	Awakened Cursed Finger
+	Epic
+	15–25% drop from Strongest in History
+	Babylon Key
+	Mythical
+	Craft at the Babylon Key Crafter
+	Battle Shard
+	Epic
+	16% drop from Ice Queen
+	Black Frost
+	Epic
+	9% drop from Dragon Slayer
+	Blood Ring
+	Mythical
+	2% drop from Vampire King
+	Blue Singularity
+	Legendary
+	2–3% drop from Strongest of Today
+	Boss Key
+	Epic
+	Quest reward from Quest NPC 1–10
+	Boss Ticket
+	Epic
+	Boss drops
+	Broken Sword
+	Epic
+	Drops from any enemy
+	Calamity Seal
+	Legendary
+	Drops from any enemy
+	Casull
+	Mythical
+	2% drop from Vampire King
+	Clan Reroll
+	Legendary
+	Around 0.22% drop from enemies; rate varies by NPC level
+	Common Chest
+	Common
+	1.8% drop from any enemy
+	Conqueror Fragment
+	Mythical
+	Enemy drops
+	Crescent Shard
+	Mythical
+	1.06% drop from Moon Slayer
+	Crimson Heart
+	Mythical
+	2.5% drop from Cursed King
+	Cursed Finger
+	Epic
+	20% drop from Cursed King
+	Cursed Flesh
+	Mythical
+	0.65–0.9% drop from Strongest in History
+	Cursed Talisman
+	Legendary
+	Drops from curse bosses
+	Dark Ring
+	Legendary
+	7% drop from Solo Hunter
+	Demon Remnant
+	Legendary
+	13% drop from Moon Slayer
+	Demonite Core
+	Mythic
+	TBC
+	Demonic Fragment
+	Epic
+	TBC
+	Demonic Shard
+	Legendary
+	TBC
+	Destruction Eye
+	Mythical
+	TBC
+	Dismantle Fang
+	Legendary
+	8% drop from Cursed King
+	Divergent Pulse
+	Legendary
+	4% drop from Cursed Vessel
+	Divine Fragment
+	Epic
+	6% drop from Madoka
+	Divine Grail
+	Legendary
+	Craft at Boss Island
+	Dungeon Key
+	Epic
+	World boss drops, except Shadow
+	Dungeon Token
+	Epic
+	Reward for clearing dungeons
+	Energy Core
+	Rare
+	25% drop from Cursed Vessel
+	Energy Shard
+	Legendary
+	Strong Sorcerer boss drops
+	Epic Chest
+	Epic
+	0.45% drop from any enemy
+	Flash Impact
+	Epic
+	9% drop from Cursed Vessel
+	Frost Brand
+	Mythical
+	1% drop from Ice Queen
+	Glacier Remnant
+	Legendary
+	5% drop from Ice Queen
+	Golden Essence
+	Legendary
+	1.5–2.5% drop from King of Heroes
+	Haki Color Reroll
+	Rare
+	2–3% from mini-bosses, 30% from world bosses
+	Heart
+	Epic
+	Drops from Cupid Striker and Madoka
+	Hogyoku Fragment
+	Mythical
+	1.2% drop from Manipulator
+	 
+Materials I–P
+
+
+Item
+	Rarity
+	How to obtain
+	Ice Core
+	Mythical
+	0.5% drop from Ice Queen
+	Illusion Prism
+	Epic
+	8% drop from Manipulator
+	Imperial Mark
+	Mythical
+	TBC
+	Imperial Seal
+	Mythical
+	2% drop from Qin Shi
+	Infinity Core
+	Legendary
+	3% drop from Limitless Sorcerer
+	Infinity Domain Shard
+	Mythical
+	Obtain from the Infinity Domain Shard NPC
+	Infinity Essence
+	Mythical
+	0.65–0.9% drop from Strongest of Today
+	Iron
+	Rare
+	2–4% drop from Jungle Island+ enemies
+	Jade Tablet
+	Legendary
+	6% drop from Qin Shi
+	Kamish Dagger
+	Mythical
+	0.75–1.4% drop from Shadow Monarch
+	Legendary Chest
+	Legendary
+	0.25% drop from any enemy
+	Limitless Key
+	Epic
+	30% from Gojo, 0.6% from Strong Sorcerer
+	Limitless Ring
+	Epic
+	8% drop from Limitless Sorcerer
+	Lunar Essence
+	Legendary
+	4.63% drop from Moon Slayer
+	Malevolent Key
+	Epic
+	30% from Sukuna, 0.6% from Curse
+	Malevolent Soul
+	Legendary
+	2–3% drop from Strongest in History
+	Mirage Pen
+	Epic
+	20% drop from Manipulator
+	Monarch Core
+	Epic
+	6.75–12% drop from Shadow Monarch
+	Monarch Essence
+	Legendary
+	2.75–6.5% drop from Shadow Monarch
+	Moon Crest
+	Mythical
+	0.45% drop from Moon Slayer
+	Mythical Chest
+	Mythical
+	0.05% drop from any enemy
+	Mythril
+	Legendary
+	0.5–1.5% drop from Desert Island+ enemies
+	Obsidian
+	Epic
+	1–2% drop from Desert Island+ enemies
+	Phantasm Core
+	Mythical
+	0.5–0.75% drop from King of Heroes
+	Pink Gem
+	Mythical
+	0.75% drop from Madoka
+	Power Shard
+	Legendary
+	Drops from mobs
+	 
+Materials Q–Z
+
+
+Item
+	Rarity
+	How to obtain
+	Race Reroll
+	Epic
+	Boss drops and codes
+	Radiant Core
+	Legendary
+	2% drop from Madoka
+	Rare Chest
+	Rare
+	0.8% drop from any enemy
+	Reiatsu Core
+	Legendary
+	3% drop from Manipulator
+	Reversal Pulse
+	Epic
+	15–25% drop from Strongest of Today
+	Sacred Bow
+	Legendary
+	4% drop from Madoka
+	Sage Pulse
+	Epic
+	13.5–22.5% drop from Rimuru, based on difficulty
+	Secret Chest
+	Secret
+	0.02% drop from bosses
+	Shadow Crystal
+	Mythical
+	0.5–1% drop from Shadow Monarch
+	Shadow Essence
+	Legendary
+	2–4.5% drop from Shadow Monarch
+	Shadow Heart
+	Mythical
+	2% drop from Solo Hunter
+	Shrine Domain Shard
+	Mythical
+	Craft at the Shard Domain NPC
+	Silver Requiem
+	Legendary
+	3.5% drop from Dragon Slayer
+	Six Eye
+	Legendary
+	6–8% drop from Strongest of Today
+	Slime Core
+	Mythical
+	0.55–0.8% drop from Slime
+	Slime Key
+	Epic
+	Exchange Slime Shards at the NPC
+	Slime Remnant
+	Legendary
+	1.75–22.8% drop from Slime
+	Slime Shard
+	Epic
+	Slime Warrior drops
+	Soul Amulet
+	Legendary
+	8% drop from Vampire King
+	Soul Flame
+	Mythical
+	0.7% drop from Soul Reaper
+	Soul Fragment
+	Epic
+	6% drop from Soul Reaper
+	Spiritual Core
+	Legendary
+	1.75% drop from Soul Reaper
+	Tempest Seal
+	Legendary
+	5.5–7.5% drop from Slime
+	Throne Remnant
+	Epic
+	11.5–20% drop from King of Heroes
+	Trait Reroll
+	Epic
+	World boss drops
+	Umbral Capsule
+	Epic
+	12.5–35% drop from Shadow
+	Upper Seal
+	Legendary
+	Drops from mobs
+	Vessel Ring
+	Epic
+	6–8% drop from Strongest in History
+	Void Fragment
+	Epic
+	20% drop from Limitless Sorcerer
+	Void Seed
+	Legendary
+	4.5–15% drop from Shadow
+	Wood
+	Common
+	5–7% drop from any enemy
+	Worthiness Fragment
+	Epic
+	5% drop from Hollow (Lv. 5500)
+	Wyrm Brand
+	Epic
+	25% drop from Dragon Slayer
